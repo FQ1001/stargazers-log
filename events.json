@@ -1,0 +1,5 @@
+[
+  {"name":"microsoft/vscode","description":"Visual Studio Code editor","url":"https://github.com/microsoft/vscode","language":"TypeScript","stars":170000},
+  {"name":"facebook/react","description":"Library for building user interfaces","url":"https://github.com/facebook/react","language":"JavaScript","stars":230000},
+  {"name":"python/cpython","description":"The Python programming language","url":"https://github.com/python/cpython","language":"Python","stars":65000}
+]
